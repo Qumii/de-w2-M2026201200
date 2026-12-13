@@ -1,0 +1,6 @@
+﻿addim,evvel_setir,sonra_setir,tesir_eden_setir,sebeb
+Tam dublikat sifarişlərin silinməsi,61563,61200,363,Eyni sifarişin təkrar hesablanaraq gəliri şişirtməsinin qarşısı alındı.
+N/A məbləğli sifarişlərin silinməsi,61200,61021,179,Məbləğ olmadan gəlir hesablamaq mümkün deyil.
+Mənfi məbləğli sifarişlərin silinməsi,61021,60739,282,Bu datasetdə mənfi sifariş məbləği etibarlı satış kimi qəbul edilmir.
+2027-ci ilə düşən tarixlərin silinməsi,60739,60607,132,Tapşırığın dataset dövrü 2026-cı ildir.
+Müştərisi tapılmayan sifarişlərin silinməsi,60607,59756,851,851 sifarişin customer_id-si müştəri cədvəlində tapılmadı; şəhər üzrə hesabat üçün çıxarıldı.
